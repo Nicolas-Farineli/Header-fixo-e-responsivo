@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+body {
+    padding-top: 50px;
+}
+
+/* Inicio Header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 5;
+    border-bottom: solid 1px #ccc;
+    background-color: white;
+}
+
+.headerContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.hamburguer {
+    display: none;
+    border: none;
+    background-color: transparent;
+
+    img {
+        width: 28px;
+        height: 28px;
+    }
+
+}
+
+.menuClose {
+    display: none;
+
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.menuLink {
+    color: #121212;
+    font-weight: 600;
+}
+
+.brand {
+
+    a {
+        color: #121212;
+        font-weight: 600;
+        font-size: 20px;
+    }
+}
+
+/* Fim Header */
+
+@media(max-width: 650px){
+    .hamburguer{
+        display: flex;
+    }
+    .menu{
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: #ccc;
+        height: 100vh;
+        flex-direction: column;
+        width: 50%;
+        padding: 12px 24px;
+        transition: transform 0.3s ease;
+        transform: translateX(-100%);
+    }
+
+    .brand{
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-right: 28px;
+    }
+
+    .menuClose{
+        display: flex;
+        align-self: flex-end;
+        border: 0;
+        background-color: transparent;
+        img{
+            width: 28px;
+            height: 28px;
+            
+        }
+    }
+
+    .isOpen{
+        transform: translateX(0);
+    }
+}
